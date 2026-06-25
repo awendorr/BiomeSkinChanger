@@ -7,3 +7,7 @@
 Bu mod açıkken farklı biyomlara (örneğin karlı bir bölgeden çöle) geçtiğinizde skin'iniz ortamın temasına uygun bir şekilde güncellenir.
 
 ✅ **Sürüm Uyumluluğu:** Bu eklenti, **Minecraft 1.21.11** sürümünde bizzat test edilmiş ve kusursuz çalıştığı onaylanmıştır.
+
+
+## 📥 İndir
+[Eklentiyi İndirmek İçin Tıklayın (BiomeSkinChanger-1.0.jar)](target/BiomeSkinChanger-1.0.jar)
