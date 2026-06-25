@@ -1,0 +1,9 @@
+name: BiomeSkinChanger
+version: '1.0'
+main: com.davud.biomeskinchanger.BiomeSkinChanger
+api-version: '1.21'
+commands:
+  changebiome:
+    description: Toggles biome skin changer mode.
+    usage: /<command>
+    permission: biomeskinchanger.use
